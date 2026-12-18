@@ -1,0 +1,17 @@
+{
+  "name": "core-hq",
+  "private": true,
+  "type": "module",
+  "description": "CORE HQ weekly drop prototype. index.html is the app; src/components holds typed React components compiled to components-dist.",
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "build:components": "tsc -p tsconfig.json && node scripts/inline-components.mjs",
+    "build": "npm run build:components"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/three": "^0.170.0",
+    "three": "^0.170.0",
+    "typescript": "^5.6.3"
+  }
+}
